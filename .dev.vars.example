@@ -1,0 +1,3 @@
+# Optional. If set, protected/admin routes can use this secret in future versions.
+# Do not commit your real .dev.vars file.
+API_ADMIN_KEY=replace-with-a-long-random-secret
